@@ -7,3 +7,7 @@ Welcome to the f23-biblioswap wiki!
 [Feasibility Presentation.pdf](https://github.com/gvsucis/f23-biblioswap/files/12654745/Feasibility.Presentation.pdf)
 
 [Sprint 2 Presentation](https://docs.google.com/presentation/d/1k5rt76zhU6V74k6zTpyg7ibCYK4MZc9nhNp8to-WDNw/edit#slide=id.p)
+
+[Sprint 4 Presentation](https://docs.google.com/presentation/d/106qjAvKj47ebyfhOurozXizN__mB9gSlI3MX3-fFSS8/edit#slide=id.g29ab9d8318b_0_338)
+
+![Capstone_Board](https://github.com/gvsucis/f23-biblioswap/assets/75272179/a7598639-595c-41ec-869e-c84014598e2e)
