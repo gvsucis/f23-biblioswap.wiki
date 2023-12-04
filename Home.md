@@ -10,4 +10,6 @@ Welcome to the f23-biblioswap wiki!
 
 [Sprint 4 Presentation](https://docs.google.com/presentation/d/106qjAvKj47ebyfhOurozXizN__mB9gSlI3MX3-fFSS8/edit#slide=id.g29ab9d8318b_0_338)
 
+[Sprint Report 4.docx](https://github.com/gvsucis/f23-biblioswap/files/13541306/Sprint.Report.4.docx)
+
 ![Capstone_Board](https://github.com/gvsucis/f23-biblioswap/assets/75272179/a7598639-595c-41ec-869e-c84014598e2e)
