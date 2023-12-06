@@ -12,4 +12,6 @@ Welcome to the f23-biblioswap wiki!
 
 [Sprint Report 4.docx](https://github.com/gvsucis/f23-biblioswap/files/13541372/Sprint.Report.4.docx)
 
+[CIS467 Biblioswap Abstract.docx](https://github.com/gvsucis/f23-biblioswap/files/13575248/CIS467.Biblioswap.Abstract.docx)
+
 ![Capstone_Board](https://github.com/gvsucis/f23-biblioswap/assets/75272179/a7598639-595c-41ec-869e-c84014598e2e)
